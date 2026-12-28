@@ -1,12 +1,13 @@
 {
-  "versionCode": 6,
-  "versionName": "1.4.1",
+  "versionCode": 7,
+  "versionName": "1.5.0",
   "notes": [
-    "실험을 재생할 때 화면이 깜박이던 문제를 고침",
-    "재생 단추의 글자가 두 줄로 나뉘던 문제를 고침",
-    "실험을 보고 돌아올 때 목록이 바로 나타남"
+    "첫 화면이 분야별 메뉴로 바뀜: 분야를 누르면 그 실험만 묶음별로 보임",
+    "실험 하나가 스크롤 없이 한 화면에 들어옴: 할 일, 그림, 측정값, 조절",
+    "조건을 바꾸면 무엇이 달라졌는지 한 문장으로 알려 줌",
+    "그래프, 기록, 문제, 설명은 아래쪽 탭으로 옮김"
   ],
   "apk": "https://raw.githubusercontent.com/kajungil05/hanbbyeom-lab/main/download/hanbbyeom-lab.apk",
-  "size": 2113665,
-  "sha256": "f187464f18e68e4bb09b45aa7bfa27e608b779476552ac8d18d572b8e36201e4"
+  "size": 2121857,
+  "sha256": "2696be3a4d49cba0cadf745b400916e8b43fe8d5d1f88a110caabd6f9b268e57"
 }
