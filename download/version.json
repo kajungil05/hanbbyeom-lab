@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "1.6.0",
+  "versionCode": 10,
+  "versionName": "1.6.1",
   "notes": [
     "천문대 추가: 날짜와 장소를 바꾸며 별자리, 행성, 달, 일식과 월식을 관측하고 미션 14개를 풀 수 있음",
     "실험 299개의 설명, 식, 문제를 다시 검사해 88군데를 고침",
@@ -8,6 +8,6 @@
     "실험을 재생할 때 화면이 깜박이던 문제를 고침"
   ],
   "apk": "https://raw.githubusercontent.com/kajungil05/hanbbyeom-lab/main/download/hanbbyeom-lab.apk",
-  "size": 2466780,
-  "sha256": "5d7754f944e4e9a550faf19fce8f86c8e5cf5dc0f6645fd075e6317b7b160e52"
+  "size": 2470876,
+  "sha256": "8d731e502ba765da3f797dc7d1c226f0a6342125aeb8cda0f7d990fd3eaab4e4"
 }
