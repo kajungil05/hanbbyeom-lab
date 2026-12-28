@@ -1,13 +1,13 @@
 {
-  "versionCode": 7,
-  "versionName": "1.5.0",
+  "versionCode": 8,
+  "versionName": "1.5.1",
   "notes": [
-    "첫 화면이 분야별 메뉴로 바뀜: 분야를 누르면 그 실험만 묶음별로 보임",
-    "실험 하나가 스크롤 없이 한 화면에 들어옴: 할 일, 그림, 측정값, 조절",
-    "조건을 바꾸면 무엇이 달라졌는지 한 문장으로 알려 줌",
-    "그래프, 기록, 문제, 설명은 아래쪽 탭으로 옮김"
+    "실험 299개의 설명, 식, 문제를 다시 검사해 틀리거나 헷갈리는 곳 88군데를 고침",
+    "첫 화면이 분야별 메뉴로 바뀜",
+    "실험 하나가 스크롤 없이 한 화면에 들어옴",
+    "실험을 재생할 때 화면이 깜박이던 문제를 고침"
   ],
   "apk": "https://raw.githubusercontent.com/kajungil05/hanbbyeom-lab/main/download/hanbbyeom-lab.apk",
   "size": 2121857,
-  "sha256": "2696be3a4d49cba0cadf745b400916e8b43fe8d5d1f88a110caabd6f9b268e57"
+  "sha256": "3e9622aa8cf7db37414b13360106d995398394111f2e439726809f366dd77b22"
 }
