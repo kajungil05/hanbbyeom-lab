@@ -1,0 +1,12 @@
+{
+  "versionCode": 6,
+  "versionName": "1.4.1",
+  "notes": [
+    "실험을 재생할 때 화면이 깜박이던 문제를 고침",
+    "재생 단추의 글자가 두 줄로 나뉘던 문제를 고침",
+    "실험을 보고 돌아올 때 목록이 바로 나타남"
+  ],
+  "apk": "https://raw.githubusercontent.com/kajungil05/hanbbyeom-lab/main/download/hanbbyeom-lab.apk",
+  "size": 2113665,
+  "sha256": "f187464f18e68e4bb09b45aa7bfa27e608b779476552ac8d18d572b8e36201e4"
+}
