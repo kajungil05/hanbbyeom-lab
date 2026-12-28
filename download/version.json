@@ -1,13 +1,17 @@
 {
-  "versionCode": 10,
-  "versionName": "1.6.1",
+  "versionCode": 11,
+  "versionName": "1.7.0",
   "notes": [
+    "생물 실험 45개 추가: 세포, 식물, 인체, 신경, DNA, 유전, 생태계",
+    "학습게임 17편 추가: 방의 장치를 과학으로 풀어 탈출하고, 막히면 관련 실험으로 이동",
+    "실험 전에 예상하고 결과를 확인하는 예상하기, 핵심 정리와 흔한 오해 추가",
+    "학년별로 배우기와 용어 사전(227개) 추가",
     "천문대 추가: 날짜와 장소를 바꾸며 별자리, 행성, 달, 일식과 월식을 관측하고 미션 14개를 풀 수 있음",
     "실험 299개의 설명, 식, 문제를 다시 검사해 88군데를 고침",
     "첫 화면이 분야별 메뉴로 바뀌고, 실험 하나가 한 화면에 들어옴",
     "실험을 재생할 때 화면이 깜박이던 문제를 고침"
   ],
   "apk": "https://raw.githubusercontent.com/kajungil05/hanbbyeom-lab/main/download/hanbbyeom-lab.apk",
-  "size": 2470876,
-  "sha256": "8d731e502ba765da3f797dc7d1c226f0a6342125aeb8cda0f7d990fd3eaab4e4"
+  "size": 2838254,
+  "sha256": "3eab07cf95c9ba750caf4cf9c340123745f691b25baac31d9b54be68504067f8"
 }
