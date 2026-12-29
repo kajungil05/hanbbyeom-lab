@@ -1,7 +1,8 @@
 {
-  "versionCode": 17,
-  "versionName": "1.10.1",
+  "versionCode": 18,
+  "versionName": "1.11.0",
   "notes": [
+    "달의 위상, 일식과 월식을 3D로 바꿈: 실제 달과 지구 표면 사진을 입히고 보는 방향을 돌려 볼 수 있음",
     "블랙홀 원반에 중력 렌즈 효과를 넣음: 뒤쪽 은하가 활이나 고리로 보이고, 설명을 최근 관측 결과로 고침",
     "3극 진공관, 블랙홀 원반, 박테리오파지의 감염을 3D로 바꿈",
     "생물 실험 7개를 3D로 바꿈: 허파와 호흡 운동, 허파꽈리, 눈, 귀, 신경, 세포, DNA",
@@ -18,7 +19,7 @@
     "첫 화면이 분야별 메뉴로 바뀌고, 실험 하나가 한 화면에 들어옴",
     "실험을 재생할 때 화면이 깜박이던 문제를 고침"
   ],
-  "apk": "https://raw.githubusercontent.com/kajungil05/hanbbyeom-lab/0ea1797e9fcf01cf123750b586841976a332ad85/download/hanbbyeom-lab.apk",
-  "size": 4564513,
-  "sha256": "87017d9bbd1ea13378fd5dcce805a82adc1c01878ca2804c565c6123f2edcd44"
+  "apk": "https://raw.githubusercontent.com/kajungil05/hanbbyeom-lab/1ab2a65a2ce5091a58bf1427f0eb56445e919706/download/hanbbyeom-lab.apk",
+  "size": 4798304,
+  "sha256": "f249d169866927c9f24449539b0d31ed218b46bf260ea328cd81a4afd82c32f9"
 }
