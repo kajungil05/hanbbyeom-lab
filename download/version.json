@@ -1,12 +1,21 @@
 {
-  "versionCode": 23,
-  "versionName": "1.16.0",
+  "versionCode": 24,
+  "versionName": "1.17.0",
   "notes": [
-    "쉽게 읽는 반도체 1장, 글 7편",
-    "읽다가 바로 실험하고 돌아오기",
-    "실험에서 관련 글 열기"
+    "원자 본보기 118개 3D",
+    "주기율표에서 3D 원자 바로 보기",
+    "110, 111번 전자 배치 고침"
   ],
   "history": [
+    {
+      "v": "1.17.0",
+      "d": "12월 29일",
+      "n": [
+        "원자 본보기 118개 3D",
+        "주기율표에서 3D 원자 바로 보기",
+        "110, 111번 전자 배치 고침"
+      ]
+    },
     {
       "v": "1.16.0",
       "d": "12월 29일",
@@ -186,7 +195,7 @@
       ]
     }
   ],
-  "apk": "https://raw.githubusercontent.com/kajungil05/hanbbyeom-lab/4ab1129ede2b10e2bf392ead26778b71887dc62a/download/hanbbyeom-lab.apk",
-  "size": 5551446,
-  "sha256": "36e6d47cb05b33de02b39c3bca07f193bbfe5ecad613455658ee7c89c1cfa128"
+  "apk": "https://raw.githubusercontent.com/kajungil05/hanbbyeom-lab/ab2fa83d14cf486ca0d560350c44c98931af12fb/download/hanbbyeom-lab.apk",
+  "size": 5567986,
+  "sha256": "99746cfb8e1ebada1779d0e39441dee720c4e996a0a65a3c7ee37f4141eae9d4"
 }
