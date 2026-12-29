@@ -1,12 +1,21 @@
 {
-  "versionCode": 19,
-  "versionName": "1.12.0",
+  "versionCode": 20,
+  "versionName": "1.13.0",
   "notes": [
-    "MOSFET, 적층 메모리 3D",
-    "분자의 모양, 이온 결정 3D",
-    "행성의 공전 3D"
+    "막대자석과 나침반 3D",
+    "교류 발전기 3D",
+    "전동기 3D"
   ],
   "history": [
+    {
+      "v": "1.13.0",
+      "d": "12월 29일",
+      "n": [
+        "막대자석과 나침반 3D",
+        "교류 발전기 3D",
+        "전동기 3D"
+      ]
+    },
     {
       "v": "1.12.0",
       "d": "12월 29일",
@@ -150,7 +159,7 @@
       ]
     }
   ],
-  "apk": "https://raw.githubusercontent.com/kajungil05/hanbbyeom-lab/6fbaa545c4a6adf692c12d60baa76e009ea3c24d/download/hanbbyeom-lab.apk",
-  "size": 4885006,
-  "sha256": "a052ccf4ae6f111fabd68fa9553c22c247cd65ad40a497e0ba1465dba53a247b"
+  "apk": "https://raw.githubusercontent.com/kajungil05/hanbbyeom-lab/c8cb6847ec5abe338a8d8d9e5ef984ef2d694909/download/hanbbyeom-lab.apk",
+  "size": 4946746,
+  "sha256": "1291b89044553e35880d1ef667decd60aff81dd9977c27fcb88fbf28baa447dd"
 }
