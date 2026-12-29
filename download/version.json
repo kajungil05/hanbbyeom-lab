@@ -1,12 +1,21 @@
 {
-  "versionCode": 21,
-  "versionName": "1.14.0",
+  "versionCode": 22,
+  "versionName": "1.15.0",
   "notes": [
-    "소화, 오줌이 만들어지는 길 3D",
-    "근육, 세포 분열 3D",
-    "알파 입자 산란 3D"
+    "오른손 법칙, 자기장 실험 3D",
+    "난할과 착상, 기공, 세포막 3D",
+    "분자 만들기, 원자 만들기 3D"
   ],
   "history": [
+    {
+      "v": "1.15.0",
+      "d": "12월 29일",
+      "n": [
+        "오른손 법칙, 자기장 실험 3D",
+        "난할과 착상, 기공, 세포막 3D",
+        "분자 만들기, 원자 만들기 3D"
+      ]
+    },
     {
       "v": "1.14.0",
       "d": "12월 29일",
@@ -168,7 +177,7 @@
       ]
     }
   ],
-  "apk": "https://raw.githubusercontent.com/kajungil05/hanbbyeom-lab/683e993beda657c4fce99cd22323f2351eab1c6d/download/hanbbyeom-lab.apk",
-  "size": 5340886,
-  "sha256": "31f168c0b35fc5953cd1022b722bd658aedef52d644b438eba3078d236a8bee8"
+  "apk": "https://raw.githubusercontent.com/kajungil05/hanbbyeom-lab/aa6dbab8add4b5296fd40fe8252c08c1798c3ead/download/hanbbyeom-lab.apk",
+  "size": 5440204,
+  "sha256": "e320068941042246942d5cf94a9a73d97c5a205eb1b3420d5aea64d931f26a20"
 }
