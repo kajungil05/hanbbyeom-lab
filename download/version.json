@@ -1,12 +1,21 @@
 {
-  "versionCode": 24,
-  "versionName": "1.17.0",
+  "versionCode": 25,
+  "versionName": "1.18.0",
   "notes": [
-    "원자 본보기 118개 3D",
-    "주기율표에서 3D 원자 바로 보기",
-    "110, 111번 전자 배치 고침"
+    "우주 이야기 3편, 3D 장면 19개",
+    "초신성과 중성자별 이야기",
+    "블랙홀과 중성자별의 충돌"
   ],
   "history": [
+    {
+      "v": "1.18.0",
+      "d": "12월 29일",
+      "n": [
+        "우주 이야기 3편, 3D 장면 19개",
+        "초신성과 중성자별 이야기",
+        "블랙홀과 중성자별의 충돌"
+      ]
+    },
     {
       "v": "1.17.0",
       "d": "12월 29일",
@@ -195,7 +204,7 @@
       ]
     }
   ],
-  "apk": "https://raw.githubusercontent.com/kajungil05/hanbbyeom-lab/ab2fa83d14cf486ca0d560350c44c98931af12fb/download/hanbbyeom-lab.apk",
-  "size": 5567986,
-  "sha256": "99746cfb8e1ebada1779d0e39441dee720c4e996a0a65a3c7ee37f4141eae9d4"
+  "apk": "https://raw.githubusercontent.com/kajungil05/hanbbyeom-lab/7981bbd8709aac2eaa716290bd2f345a94790309/download/hanbbyeom-lab.apk",
+  "size": 5810517,
+  "sha256": "d32d757087c081e2c27c7ad75792f16b2b396f8e044c0940a389159399de843f"
 }
