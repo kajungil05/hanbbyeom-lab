@@ -1,12 +1,21 @@
 {
-  "versionCode": 20,
-  "versionName": "1.13.0",
+  "versionCode": 21,
+  "versionName": "1.14.0",
   "notes": [
-    "막대자석과 나침반 3D",
-    "교류 발전기 3D",
-    "전동기 3D"
+    "소화, 오줌이 만들어지는 길 3D",
+    "근육, 세포 분열 3D",
+    "알파 입자 산란 3D"
   ],
   "history": [
+    {
+      "v": "1.14.0",
+      "d": "12월 29일",
+      "n": [
+        "소화, 오줌이 만들어지는 길 3D",
+        "근육, 세포 분열 3D",
+        "알파 입자 산란 3D"
+      ]
+    },
     {
       "v": "1.13.0",
       "d": "12월 29일",
@@ -159,7 +168,7 @@
       ]
     }
   ],
-  "apk": "https://raw.githubusercontent.com/kajungil05/hanbbyeom-lab/c8cb6847ec5abe338a8d8d9e5ef984ef2d694909/download/hanbbyeom-lab.apk",
-  "size": 4946746,
-  "sha256": "1291b89044553e35880d1ef667decd60aff81dd9977c27fcb88fbf28baa447dd"
+  "apk": "https://raw.githubusercontent.com/kajungil05/hanbbyeom-lab/683e993beda657c4fce99cd22323f2351eab1c6d/download/hanbbyeom-lab.apk",
+  "size": 5340886,
+  "sha256": "31f168c0b35fc5953cd1022b722bd658aedef52d644b438eba3078d236a8bee8"
 }
