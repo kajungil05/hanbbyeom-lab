@@ -1,7 +1,8 @@
 {
-  "versionCode": 13,
-  "versionName": "1.7.2",
+  "versionCode": 14,
+  "versionName": "1.8.0",
   "notes": [
+    "심장과 혈액 순환을 3D로 바꿈: 손가락으로 돌리고 확대하며 겉모습, 단면, 판막, 온몸 순환을 봄",
     "생물 실험 그림을 고침: 효소와 기질이 꼭 맞물려 결합하고 분해되는 모습, 자연 선택, 반사, DNA 복제, 먹이 관계",
     "새 버전을 더 빨리 알려 주고, 업데이트가 안 될 때 까닭과 브라우저로 받는 단추를 보여 줌",
     "학습게임 화면을 새로 꾸밈: 편마다 다른 색, 그림 위에 큰 제목이 있는 첫 장면",
@@ -14,7 +15,7 @@
     "첫 화면이 분야별 메뉴로 바뀌고, 실험 하나가 한 화면에 들어옴",
     "실험을 재생할 때 화면이 깜박이던 문제를 고침"
   ],
-  "apk": "https://raw.githubusercontent.com/kajungil05/hanbbyeom-lab/cfc5cc54e43fdff7bb6e45f895fa0c4c7d87364a/download/hanbbyeom-lab.apk",
-  "size": 2842350,
-  "sha256": "24ef48404ceebf0d8b43a85f2e126a5a39f4b6dd3d012f6d5452a480062c4ef5"
+  "apk": "https://raw.githubusercontent.com/kajungil05/hanbbyeom-lab/357a21a86e7f33f44e7f6af1b2d1379176ba245b/download/hanbbyeom-lab.apk",
+  "size": 3682261,
+  "sha256": "26db57a34b255be010115a419e31b0eafa107edc9c82efabec35596e11279e82"
 }
