@@ -1,12 +1,21 @@
 {
-  "versionCode": 22,
-  "versionName": "1.15.0",
+  "versionCode": 23,
+  "versionName": "1.16.0",
   "notes": [
-    "오른손 법칙, 자기장 실험 3D",
-    "난할과 착상, 기공, 세포막 3D",
-    "분자 만들기, 원자 만들기 3D"
+    "쉽게 읽는 반도체 1장, 글 7편",
+    "읽다가 바로 실험하고 돌아오기",
+    "실험에서 관련 글 열기"
   ],
   "history": [
+    {
+      "v": "1.16.0",
+      "d": "12월 29일",
+      "n": [
+        "쉽게 읽는 반도체 1장, 글 7편",
+        "읽다가 바로 실험하고 돌아오기",
+        "실험에서 관련 글 열기"
+      ]
+    },
     {
       "v": "1.15.0",
       "d": "12월 29일",
@@ -177,7 +186,7 @@
       ]
     }
   ],
-  "apk": "https://raw.githubusercontent.com/kajungil05/hanbbyeom-lab/aa6dbab8add4b5296fd40fe8252c08c1798c3ead/download/hanbbyeom-lab.apk",
-  "size": 5440204,
-  "sha256": "e320068941042246942d5cf94a9a73d97c5a205eb1b3420d5aea64d931f26a20"
+  "apk": "https://raw.githubusercontent.com/kajungil05/hanbbyeom-lab/4ab1129ede2b10e2bf392ead26778b71887dc62a/download/hanbbyeom-lab.apk",
+  "size": 5551446,
+  "sha256": "36e6d47cb05b33de02b39c3bca07f193bbfe5ecad613455658ee7c89c1cfa128"
 }
