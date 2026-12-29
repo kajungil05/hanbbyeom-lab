@@ -1,7 +1,8 @@
 {
-  "versionCode": 15,
-  "versionName": "1.9.0",
+  "versionCode": 16,
+  "versionName": "1.10.0",
   "notes": [
+    "3극 진공관, 블랙홀 원반, 박테리오파지의 감염을 3D로 바꿈",
     "생물 실험 7개를 3D로 바꿈: 허파와 호흡 운동, 허파꽈리, 눈, 귀, 신경, 세포, DNA",
     "심장과 혈액 순환을 3D로 바꿈: 손가락으로 돌리고 확대하며 겉모습, 단면, 판막, 온몸 순환을 봄",
     "생물 실험 그림을 고침: 효소와 기질이 꼭 맞물려 결합하고 분해되는 모습, 자연 선택, 반사, DNA 복제, 먹이 관계",
@@ -16,7 +17,7 @@
     "첫 화면이 분야별 메뉴로 바뀌고, 실험 하나가 한 화면에 들어옴",
     "실험을 재생할 때 화면이 깜박이던 문제를 고침"
   ],
-  "apk": "https://raw.githubusercontent.com/kajungil05/hanbbyeom-lab/bfc2da1c014c54fac3e355444ad065ed7a117be9/download/hanbbyeom-lab.apk",
-  "size": 4482127,
-  "sha256": "d2ebf26a2d11fba4e9450e802ed196faf320e6459f5a1bebdd9956f5f62c09de"
+  "apk": "https://raw.githubusercontent.com/kajungil05/hanbbyeom-lab/9a122bb233516b927723a75788e3076c9948556d/download/hanbbyeom-lab.apk",
+  "size": 4560417,
+  "sha256": "da5a86873a6eea26fdf8d4193e0988a824002321c0fafecd524f25ff97874d61"
 }
