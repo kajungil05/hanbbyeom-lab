@@ -1,12 +1,21 @@
 {
-  "versionCode": 25,
-  "versionName": "1.18.0",
+  "versionCode": 26,
+  "versionName": "1.19.0",
   "notes": [
-    "우주 이야기 3편, 3D 장면 19개",
-    "초신성과 중성자별 이야기",
-    "블랙홀과 중성자별의 충돌"
+    "NMOS, PMOS, CMOS 3D 실습",
+    "칩 속을 전자와 함께 달리기",
+    "게이트 손잡이로 전구 켜기"
   ],
   "history": [
+    {
+      "v": "1.19.0",
+      "d": "12월 30일",
+      "n": [
+        "NMOS, PMOS, CMOS 3D 실습",
+        "칩 속을 전자와 함께 달리기",
+        "게이트 손잡이로 전구 켜기"
+      ]
+    },
     {
       "v": "1.18.0",
       "d": "12월 29일",
@@ -204,7 +213,7 @@
       ]
     }
   ],
-  "apk": "https://raw.githubusercontent.com/kajungil05/hanbbyeom-lab/7981bbd8709aac2eaa716290bd2f345a94790309/download/hanbbyeom-lab.apk",
-  "size": 5810517,
-  "sha256": "d32d757087c081e2c27c7ad75792f16b2b396f8e044c0940a389159399de843f"
+  "apk": "https://raw.githubusercontent.com/kajungil05/hanbbyeom-lab/4dde9a5ec40aa5d875d7930b559ef3f0818c90b3/download/hanbbyeom-lab.apk",
+  "size": 5880530,
+  "sha256": "b02e204a077f6c2c1c365a4f0f7566947989a1274518c306a737abbab1229717"
 }
