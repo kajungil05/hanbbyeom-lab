@@ -1,12 +1,21 @@
 {
-  "versionCode": 41,
-  "versionName": "1.30.0",
+  "versionCode": 42,
+  "versionName": "1.31.0",
   "notes": [
-    "재해·재난과 안전 실험 4개 추가",
-    "지진, 내진 설계, 태풍, 호우",
-    "교과 설명과 용어 16개 추가"
+    "화학 반응의 규칙성 실험 4개 추가",
+    "자극과 반응 실험 3개 추가",
+    "교과 설명과 용어 18개 추가"
   ],
   "history": [
+    {
+      "v": "1.31.0",
+      "d": "12월 31일",
+      "n": [
+        "화학 반응의 규칙성 실험 4개 추가",
+        "자극과 반응 실험 3개 추가",
+        "교과 설명과 용어 18개 추가"
+      ]
+    },
     {
       "v": "1.30.0",
       "d": "12월 31일",
@@ -340,7 +349,7 @@
       ]
     }
   ],
-  "apk": "https://raw.githubusercontent.com/kajungil05/hanbbyeom-lab/3f0aab250ad443d87d78ec9f961bb5fbe51bb893/download/hanbbyeom-lab.apk",
-  "size": 10658639,
-  "sha256": "b0876b45828972a785456db7c97d2695042a1249219282fcfd361a19c5d5d244"
+  "apk": "https://raw.githubusercontent.com/kajungil05/hanbbyeom-lab/981b5bdcf5e33d62b4ea4a8ef5d62c491fa8e0d4/download/hanbbyeom-lab.apk",
+  "size": 10729602,
+  "sha256": "5e40b7bc97ae53f99d5f4c04b570153b8f692aa024c53018516bcc853503c086"
 }
