@@ -1,12 +1,20 @@
 {
-  "versionCode": 42,
-  "versionName": "1.31.0",
+  "versionCode": 43,
+  "versionName": "1.31.1",
   "notes": [
-    "화학 반응의 규칙성 실험 4개 추가",
-    "자극과 반응 실험 3개 추가",
-    "교과 설명과 용어 18개 추가"
+    "새 실험 7개 배경을 앱 분위기로",
+    "글자색도 어두운 배경에 맞춤",
+    "화학 반응의 규칙성 실험 4개 추가"
   ],
   "history": [
+    {
+      "v": "1.31.1",
+      "d": "12월 31일",
+      "n": [
+        "새 실험 7개 배경을 앱 분위기로",
+        "글자색도 어두운 배경에 맞춤"
+      ]
+    },
     {
       "v": "1.31.0",
       "d": "12월 31일",
@@ -349,7 +357,7 @@
       ]
     }
   ],
-  "apk": "https://raw.githubusercontent.com/kajungil05/hanbbyeom-lab/981b5bdcf5e33d62b4ea4a8ef5d62c491fa8e0d4/download/hanbbyeom-lab.apk",
+  "apk": "https://raw.githubusercontent.com/kajungil05/hanbbyeom-lab/085643bc9efc97b2c4d22c5f53dda169f9c4445b/download/hanbbyeom-lab.apk",
   "size": 10729602,
-  "sha256": "5e40b7bc97ae53f99d5f4c04b570153b8f692aa024c53018516bcc853503c086"
+  "sha256": "49258926b2061409074b103123a4a62f9daf946118c110d24949cbc76165cdca"
 }
