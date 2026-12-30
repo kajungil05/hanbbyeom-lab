@@ -1,12 +1,29 @@
 {
-  "versionCode": 43,
-  "versionName": "1.31.1",
+  "versionCode": 45,
+  "versionName": "1.32.0",
   "notes": [
-    "새 실험 7개 배경을 앱 분위기로",
-    "글자색도 어두운 배경에 맞춤",
-    "화학 반응의 규칙성 실험 4개 추가"
+    "교과 실험 107개 설명 자세히",
+    "용어사전 493개로 늘림",
+    "용어마다 생활 속 예 추가"
   ],
   "history": [
+    {
+      "v": "1.32.0",
+      "d": "12월 31일",
+      "n": [
+        "교과 실험 107개 설명 자세히",
+        "용어사전 493개로 늘림",
+        "용어마다 생활 속 예 추가"
+      ]
+    },
+    {
+      "v": "1.31.2",
+      "d": "12월 31일",
+      "n": [
+        "목록 그림도 새 배경으로 다시 찍음",
+        "새 실험 7개 구도를 가깝게"
+      ]
+    },
     {
       "v": "1.31.1",
       "d": "12월 31일",
@@ -357,7 +374,7 @@
       ]
     }
   ],
-  "apk": "https://raw.githubusercontent.com/kajungil05/hanbbyeom-lab/085643bc9efc97b2c4d22c5f53dda169f9c4445b/download/hanbbyeom-lab.apk",
-  "size": 10729602,
-  "sha256": "49258926b2061409074b103123a4a62f9daf946118c110d24949cbc76165cdca"
+  "apk": "https://raw.githubusercontent.com/kajungil05/hanbbyeom-lab/a9b96cd4a12d3ef9f54042416defcfd297891602/download/hanbbyeom-lab.apk",
+  "size": 10996436,
+  "sha256": "7a00964ed5437229eb1f01a8daa4a8995333e2923402a0a2d0c47e3fdc32d583"
 }
