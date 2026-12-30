@@ -1,12 +1,21 @@
 {
-  "versionCode": 34,
-  "versionName": "1.26.0",
+  "versionCode": 35,
+  "versionName": "1.26.1",
   "notes": [
-    "생물 실험 7개 더 입체로",
-    "풀숲과 핏방울 속 들어가기",
-    "생물 16가지 가까이 보기"
+    "혈액형 확률 네 가지를 한눈에",
+    "조건을 바꾼 뒤 설명이 바로 맞음",
+    "그림 크기가 덜 흔들림"
   ],
   "history": [
+    {
+      "v": "1.26.1",
+      "d": "12월 30일",
+      "n": [
+        "혈액형 확률 네 가지를 한눈에",
+        "조건을 바꾼 뒤 설명이 바로 맞음",
+        "그림 크기가 덜 흔들림"
+      ]
+    },
     {
       "v": "1.26.0",
       "d": "12월 30일",
@@ -277,7 +286,7 @@
       ]
     }
   ],
-  "apk": "https://raw.githubusercontent.com/kajungil05/hanbbyeom-lab/b5f2e861cc2db7340000da90dbeee313b1f8bef2/download/hanbbyeom-lab.apk",
+  "apk": "https://raw.githubusercontent.com/kajungil05/hanbbyeom-lab/24c23a1b947e9cbca1a8b333d29fbb091dfca186/download/hanbbyeom-lab.apk",
   "size": 9948967,
-  "sha256": "c6b226f73fdb626660eafa313fad20495ac95c9ff527ec3ed7ac4b2f6057d51d"
+  "sha256": "61ab922174113c998c23babe97555b2972a064630dc5e08077dc353faa5a8a20"
 }
