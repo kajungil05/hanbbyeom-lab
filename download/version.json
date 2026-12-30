@@ -1,12 +1,21 @@
 {
-  "versionCode": 35,
-  "versionName": "1.26.1",
+  "versionCode": 36,
+  "versionName": "1.27.0",
   "notes": [
-    "혈액형 확률 네 가지를 한눈에",
-    "조건을 바꾼 뒤 설명이 바로 맞음",
-    "그림 크기가 덜 흔들림"
+    "생물 실험 10개 더 입체로",
+    "설명 탭을 교과 중심으로 자세히",
+    "용어 37개 더하고 보기 붙임"
   ],
   "history": [
+    {
+      "v": "1.27.0",
+      "d": "12월 30일",
+      "n": [
+        "생물 실험 10개 더 입체로",
+        "설명 탭을 교과 중심으로 자세히",
+        "용어 37개 더하고 보기 붙임"
+      ]
+    },
     {
       "v": "1.26.1",
       "d": "12월 30일",
@@ -286,7 +295,7 @@
       ]
     }
   ],
-  "apk": "https://raw.githubusercontent.com/kajungil05/hanbbyeom-lab/24c23a1b947e9cbca1a8b333d29fbb091dfca186/download/hanbbyeom-lab.apk",
-  "size": 9948967,
-  "sha256": "61ab922174113c998c23babe97555b2972a064630dc5e08077dc353faa5a8a20"
+  "apk": "https://raw.githubusercontent.com/kajungil05/hanbbyeom-lab/5b05792548091fa464c39f8e84259c8ffb6054f2/download/hanbbyeom-lab.apk",
+  "size": 10089841,
+  "sha256": "02c3505fb7789d406c6c431dccdf4835d700b61b923a2b60f7c07ee95c911f0b"
 }
