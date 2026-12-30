@@ -1,12 +1,30 @@
 {
-  "versionCode": 39,
-  "versionName": "1.29.0",
+  "versionCode": 41,
+  "versionName": "1.30.0",
   "notes": [
-    "중3 수권과 해수의 순환 실험 6개",
-    "바닷속과 댐 아래에서 보기",
-    "교과 설명과 바다 용어 19개"
+    "재해·재난과 안전 실험 4개 추가",
+    "지진, 내진 설계, 태풍, 호우",
+    "교과 설명과 용어 16개 추가"
   ],
   "history": [
+    {
+      "v": "1.30.0",
+      "d": "12월 31일",
+      "n": [
+        "재해·재난과 안전 실험 4개 추가",
+        "지진, 내진 설계, 태풍, 호우",
+        "교과 설명과 용어 16개 추가"
+      ]
+    },
+    {
+      "v": "1.29.1",
+      "d": "12월 31일",
+      "n": [
+        "물고기를 줄무늬 고등어 떼로 새로 만듦",
+        "집, 공장, 논, 강물을 실제처럼 새로 만듦",
+        "단추에 가리던 글자 자리 옮김"
+      ]
+    },
     {
       "v": "1.29.0",
       "d": "12월 31일",
@@ -322,7 +340,7 @@
       ]
     }
   ],
-  "apk": "https://raw.githubusercontent.com/kajungil05/hanbbyeom-lab/b0e93067f08e537805a0e1e48b4ba8428746f308/download/hanbbyeom-lab.apk",
-  "size": 10555370,
-  "sha256": "0d885ace5c9d065b1e865381fb4fc42e80d56b686142be0ee31ac9b72ee1f72a"
+  "apk": "https://raw.githubusercontent.com/kajungil05/hanbbyeom-lab/3f0aab250ad443d87d78ec9f961bb5fbe51bb893/download/hanbbyeom-lab.apk",
+  "size": 10658639,
+  "sha256": "b0876b45828972a785456db7c97d2695042a1249219282fcfd361a19c5d5d244"
 }
