@@ -1,12 +1,21 @@
 {
-  "versionCode": 38,
-  "versionName": "1.28.0",
+  "versionCode": 39,
+  "versionName": "1.29.0",
   "notes": [
-    "중3 날씨와 기후변화 실험 9개",
-    "구름 속, 전선 아래에서 보기",
-    "교과 설명과 날씨 용어 35개"
+    "중3 수권과 해수의 순환 실험 6개",
+    "바닷속과 댐 아래에서 보기",
+    "교과 설명과 바다 용어 19개"
   ],
   "history": [
+    {
+      "v": "1.29.0",
+      "d": "12월 31일",
+      "n": [
+        "중3 수권과 해수의 순환 실험 6개",
+        "바닷속과 댐 아래에서 보기",
+        "교과 설명과 바다 용어 19개"
+      ]
+    },
     {
       "v": "1.28.0",
       "d": "12월 30일",
@@ -313,7 +322,7 @@
       ]
     }
   ],
-  "apk": "https://raw.githubusercontent.com/kajungil05/hanbbyeom-lab/dfab0c6548399738938eea76e94af5436905f65a/download/hanbbyeom-lab.apk",
-  "size": 10423271,
-  "sha256": "4b890a7094d6017ec28c2f975b8bfb3aeaaba33738de5da775f14d58ea060945"
+  "apk": "https://raw.githubusercontent.com/kajungil05/hanbbyeom-lab/b0e93067f08e537805a0e1e48b4ba8428746f308/download/hanbbyeom-lab.apk",
+  "size": 10555370,
+  "sha256": "0d885ace5c9d065b1e865381fb4fc42e80d56b686142be0ee31ac9b72ee1f72a"
 }
