@@ -1,12 +1,21 @@
 {
-  "versionCode": 31,
-  "versionName": "1.23.0",
+  "versionCode": 32,
+  "versionName": "1.24.0",
   "notes": [
-    "우주를 짠 그물, 더 사실적으로",
-    "지구와 창백한 푸른 점 장면",
-    "웅장한 배경음악과 끄기 단추"
+    "생물 실험 12개 3D로",
+    "세포막, 이자섬, 근육 속 탐험",
+    "리보솜과 조리아도 입체로"
   ],
   "history": [
+    {
+      "v": "1.24.0",
+      "d": "12월 30일",
+      "n": [
+        "생물 실험 12개 3D로",
+        "세포막, 이자섬, 근육 속 탐험",
+        "리보솜과 조리아도 입체로"
+      ]
+    },
     {
       "v": "1.23.0",
       "d": "12월 30일",
@@ -250,7 +259,7 @@
       ]
     }
   ],
-  "apk": "https://raw.githubusercontent.com/kajungil05/hanbbyeom-lab/a66d9e399b4a4407dc59e8ea03b43b5ec31ddbd4/download/hanbbyeom-lab.apk",
-  "size": 8958649,
-  "sha256": "32e6007027ecf01af75c8feaa0c73d51a36d10b04b2dc80347eb421213aeadd6"
+  "apk": "https://raw.githubusercontent.com/kajungil05/hanbbyeom-lab/3a140faf4b04d6a655d9db6118ed263173fe896f/download/hanbbyeom-lab.apk",
+  "size": 9169494,
+  "sha256": "463bab229add65eb1c09c91cdea4ce049ae0952cd5503879f9a03ead7d61b415"
 }
