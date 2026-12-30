@@ -1,12 +1,21 @@
 {
-  "versionCode": 37,
-  "versionName": "1.27.1",
+  "versionCode": 38,
+  "versionName": "1.28.0",
   "notes": [
-    "노란 단추가 안 눌리던 문제 고침",
-    "비커와 엽록체 등 장면 전환",
-    "단추를 누르는 자리 넓힘"
+    "중3 날씨와 기후변화 실험 9개",
+    "구름 속, 전선 아래에서 보기",
+    "교과 설명과 날씨 용어 35개"
   ],
   "history": [
+    {
+      "v": "1.28.0",
+      "d": "12월 30일",
+      "n": [
+        "중3 날씨와 기후변화 실험 9개",
+        "구름 속, 전선 아래에서 보기",
+        "교과 설명과 날씨 용어 35개"
+      ]
+    },
     {
       "v": "1.27.1",
       "d": "12월 30일",
@@ -304,7 +313,7 @@
       ]
     }
   ],
-  "apk": "https://raw.githubusercontent.com/kajungil05/hanbbyeom-lab/57eb2b18f7375845d003436be7773779b7cd0282/download/hanbbyeom-lab.apk",
-  "size": 10089841,
-  "sha256": "c1bdc963d808ce25db1f501c60599be60fdbec5164fe2fe0a5c3c7cce4e8b886"
+  "apk": "https://raw.githubusercontent.com/kajungil05/hanbbyeom-lab/dfab0c6548399738938eea76e94af5436905f65a/download/hanbbyeom-lab.apk",
+  "size": 10423271,
+  "sha256": "4b890a7094d6017ec28c2f975b8bfb3aeaaba33738de5da775f14d58ea060945"
 }
