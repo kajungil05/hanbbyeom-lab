@@ -1,12 +1,22 @@
 {
-  "versionCode": 28,
-  "versionName": "1.20.0",
+  "versionCode": 29,
+  "versionName": "1.21.0",
   "notes": [
-    "계절, 밀물과 썰물, 금성 3D",
-    "별의 일생, 우리은하 여행 3D",
-    "NMOS·PMOS·CMOS 실습 다듬음"
+    "화성, 흑점, 혜성 3D 실습",
+    "외계 행성, 암흑 물질 3D 실습",
+    "접합 트랜지스터 3D 실습"
   ],
   "history": [
+    {
+      "v": "1.21.0",
+      "d": "12월 30일",
+      "n": [
+        "화성, 흑점, 혜성 3D 실습",
+        "외계 행성, 암흑 물질 3D 실습",
+        "접합 트랜지스터 3D 실습",
+        "MOSFET NMOS·PMOS 바꿔 보기"
+      ]
+    },
     {
       "v": "1.20.0",
       "d": "12월 30일",
@@ -222,7 +232,7 @@
       ]
     }
   ],
-  "apk": "https://raw.githubusercontent.com/kajungil05/hanbbyeom-lab/c98c62c4339567bea5c9af45ca0076933b96d5aa/download/hanbbyeom-lab.apk",
-  "size": 6073908,
-  "sha256": "64ef52ceb6eead8ec11973ea2a5d7c191661d965b26feff2c525b11ce1eb289b"
+  "apk": "https://raw.githubusercontent.com/kajungil05/hanbbyeom-lab/e1f9f5f7a56370cb3a1d14777181ef560df0d6c3/download/hanbbyeom-lab.apk",
+  "size": 6275477,
+  "sha256": "18746243af8293587a636488906ea3b75c4ba2557cfdfef07d101a73f709b4fd"
 }
