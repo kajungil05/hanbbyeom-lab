@@ -1,12 +1,21 @@
 {
-  "versionCode": 29,
-  "versionName": "1.21.0",
+  "versionCode": 30,
+  "versionName": "1.22.0",
   "notes": [
-    "화성, 흑점, 혜성 3D 실습",
-    "외계 행성, 암흑 물질 3D 실습",
-    "접합 트랜지스터 3D 실습"
+    "우주 이야기: 우주를 짠 그물",
+    "은하에서 거대구조까지 9장면",
+    "직접 계산한 우주 그물 비행"
   ],
   "history": [
+    {
+      "v": "1.22.0",
+      "d": "12월 30일",
+      "n": [
+        "우주 이야기: 우주를 짠 그물",
+        "은하에서 거대구조까지 9장면",
+        "직접 계산한 우주 그물 비행"
+      ]
+    },
     {
       "v": "1.21.0",
       "d": "12월 30일",
@@ -232,7 +241,7 @@
       ]
     }
   ],
-  "apk": "https://raw.githubusercontent.com/kajungil05/hanbbyeom-lab/e1f9f5f7a56370cb3a1d14777181ef560df0d6c3/download/hanbbyeom-lab.apk",
-  "size": 6275477,
-  "sha256": "18746243af8293587a636488906ea3b75c4ba2557cfdfef07d101a73f709b4fd"
+  "apk": "https://raw.githubusercontent.com/kajungil05/hanbbyeom-lab/b9955a46cbae737a2c227e7cc3fd126d281826fe/download/hanbbyeom-lab.apk",
+  "size": 8176239,
+  "sha256": "b70c66c0144f06e7fcdf956dfca922865339b3f09e204bcb102b1af948f9f17f"
 }
