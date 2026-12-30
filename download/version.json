@@ -1,12 +1,21 @@
 {
-  "versionCode": 33,
-  "versionName": "1.25.0",
+  "versionCode": 34,
+  "versionName": "1.26.0",
   "notes": [
-    "우주 이야기: 빅뱅, 138억 년",
-    "탄생부터 지금까지 12장면",
-    "우주 시계와 새 배경음악"
+    "생물 실험 7개 더 입체로",
+    "풀숲과 핏방울 속 들어가기",
+    "생물 16가지 가까이 보기"
   ],
   "history": [
+    {
+      "v": "1.26.0",
+      "d": "12월 30일",
+      "n": [
+        "생물 실험 7개 더 입체로",
+        "풀숲과 핏방울 속 들어가기",
+        "생물 16가지 가까이 보기"
+      ]
+    },
     {
       "v": "1.25.0",
       "d": "12월 30일",
@@ -268,7 +277,7 @@
       ]
     }
   ],
-  "apk": "https://raw.githubusercontent.com/kajungil05/hanbbyeom-lab/47fad4328885b789d768ef8acd25aaaf414572b2/download/hanbbyeom-lab.apk",
-  "size": 9919284,
-  "sha256": "a005d48d2e24ac26d7694036b7eb928344d36426bef32e614b313b6003faff53"
+  "apk": "https://raw.githubusercontent.com/kajungil05/hanbbyeom-lab/b5f2e861cc2db7340000da90dbeee313b1f8bef2/download/hanbbyeom-lab.apk",
+  "size": 9948967,
+  "sha256": "c6b226f73fdb626660eafa313fad20495ac95c9ff527ec3ed7ac4b2f6057d51d"
 }
